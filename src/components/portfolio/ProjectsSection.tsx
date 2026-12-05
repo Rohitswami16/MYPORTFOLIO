@@ -3,10 +3,34 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "DevPilot – AI-Powered GitHub Repository Assistant",
+    description:
+      "An AI-powered developer tool that allows users to connect GitHub repositories and ask questions about their codebases using natural language. Built a Retrieval-Augmented Generation (RAG) pipeline with code indexing, vector embeddings, and semantic search to retrieve relevant code context and generate AI-powered answers.",
+    tags: [
+      "Java 21",
+      "Spring Boot",
+      "Spring AI",
+      "RESTful API",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "pgvector",
+      "RAG",
+      "Groq",
+      "Ollama",
+      "Docker",
+      "GitHub Actions",
+      "GitHub API",
+    ],
+    accent: "blue",
+    github: "https://github.com/Rohitswami16/DevPilot-GitHub-AI",
+  },
+  {
     title: "Skin Disease Detection Web App",
     description:
       "AI-powered diagnostic tool trained on 10,000+ images using a ViT + LSTM + BERT ensemble model, achieving 87% diagnostic accuracy. Patients upload images and receive AI-generated prescriptions via a Django backend - 20% faster than manual evaluation.",
-    tags: ["Python", "Django", "ViT", "BERT", "LSTM"],
+    tags: ["Python", "Django", "ViT", "BERT", "LSTM", "OpenCV", "HTML", "CSS", "JavaScript"],
     accent: "purple",
     github: "https://github.com/rohitswami16/skin-disease-detection",
     live: "https://your-live-demo-link.com", // replace with actual or remove
@@ -76,6 +100,12 @@ const accentStyles: Record<
     tag: "bg-[hsl(var(--color-orange)/0.15)] text-[hsl(var(--color-orange))]",
     border: "hover:border-[hsl(var(--color-orange)/0.5)]",
     icon: "text-[hsl(var(--color-orange))]",
+  },
+  blue: {
+    glow: "card-glow-cyan",
+    tag: "bg-[hsl(var(--color-cyan)/0.15)] text-[hsl(var(--color-cyan))]",
+    border: "hover:border-[hsl(var(--color-cyan)/0.5)]",
+    icon: "text-[hsl(var(--color-cyan))]",
   },
 };
 
